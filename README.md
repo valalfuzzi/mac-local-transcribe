@@ -1,5 +1,7 @@
 [Español](README.es.md) · **English**
 
+![mac-local-transcribe](assets/banner-en.png)
+
 # mac-local-transcribe
 
 Free, private transcription on your Mac: drop in an audio or video file, get a `.txt` and a `.srt` back.

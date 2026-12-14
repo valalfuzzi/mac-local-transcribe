@@ -1,5 +1,7 @@
 **Español** · [English](README.md)
 
+![mac-local-transcribe](assets/banner.png)
+
 # mac-local-transcribe
 
 Transcripción gratis y privada en tu Mac: le das un audio o un video y te devuelve un `.txt` y un `.srt`.
